@@ -16,4 +16,3 @@
 * [Get-SpotifyTrack](Get‐SpotifyTrack)
 * [Remove-SpotifyPlaylistTracks](Remove‐SpotifyPlaylistTracks)
 * [Update-SpotifyPlaylist](Update‐SpotifyPlaylist)
-
