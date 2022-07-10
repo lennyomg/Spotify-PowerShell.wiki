@@ -69,5 +69,6 @@ $($m.ExportedFunctions.Keys | Out-Function | Join-String)
 "@
 }
 
+Get-ChildItem *.md -Exclude "Home.md" | Remove-Item -Force
 $module = Get-Module "Spotify"
-$module.ExportedFunctions.Keys | ForEach-Object { New-MarkdownHelpFunction -FunctionName $_ | Out-File "$($_).md" }
+$module.ExportedFunctions.Keys | ForEach-Object { New-MarkdownHelpFunction -FunctionName $_ | Out-File "$($_.Replace("-", "‐")).md" }
