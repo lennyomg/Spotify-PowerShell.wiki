@@ -5,7 +5,7 @@ Change playlist details.
 
 ### Syntax
 ```
-Update-SpotifyPlaylist [-PlaylistId] <String> [-Name <String>] [-Description <String>] [<CommonParameters>]
+Update-SpotifyPlaylist [-PlaylistId] <String> [-Name <String>] [-Description <String>] [-Public <Object>] [-Collaborative <Object>] [<CommonParameters>]
 ```
 
 ### Description
@@ -42,6 +42,28 @@ The new name for the playlist, for example "My New Playlist Title".
 Value for playlist description as displayed in Spotify Clients and in the Web API.
 
 * Type: String
+* Required: false
+* Position: named
+* Pipeline: false
+* Default value: none
+
+
+#### `-Public`
+
+If true the playlist will be public, if false it will be private.
+
+* Type: Object
+* Required: false
+* Position: named
+* Pipeline: false
+* Default value: none
+
+
+#### `-Collaborative`
+
+If true, the playlist will become collaborative and other users will be able to modify the playlist in their Spotify client. Note: You can only set collaborative to true on non-public playlists.
+
+* Type: Object
 * Required: false
 * Position: named
 * Pipeline: false

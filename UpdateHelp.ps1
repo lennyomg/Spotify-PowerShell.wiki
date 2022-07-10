@@ -69,6 +69,7 @@ $($m.ExportedFunctions.Keys | Out-Function | Join-String)
 "@
 }
 
+Import-Module ../Spotify-PowerShell/Spotify.psd1 -Force
 Get-ChildItem *.md -Exclude "Home.md" | Remove-Item -Force
 $module = Get-Module "Spotify"
 $module.ExportedFunctions.Keys | ForEach-Object { New-MarkdownHelpFunction -FunctionName $_ | Out-File "$($_.Replace("-", "‐")).md" }

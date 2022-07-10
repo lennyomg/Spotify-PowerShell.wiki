@@ -7,6 +7,7 @@
 * [Get-SpotifyArtist](Get‐SpotifyArtist)
 * [Get-SpotifyArtistAlbums](Get‐SpotifyArtistAlbums)
 * [Get-SpotifyArtistTopTracks](Get‐SpotifyArtistTopTracks)
+* [Get-SpotifyCurrentUser](Get‐SpotifyCurrentUser)
 * [Get-SpotifyPlaylist](Get‐SpotifyPlaylist)
 * [Get-SpotifyPlaylistTracks](Get‐SpotifyPlaylistTracks)
 * [Get-SpotifySavedAlbums](Get‐SpotifySavedAlbums)
@@ -14,5 +15,7 @@
 * [Get-SpotifySavedPlaylists](Get‐SpotifySavedPlaylists)
 * [Get-SpotifySavedTracks](Get‐SpotifySavedTracks)
 * [Get-SpotifyTrack](Get‐SpotifyTrack)
+* [New-SpotifyPlaylist](New‐SpotifyPlaylist)
 * [Remove-SpotifyPlaylistTracks](Remove‐SpotifyPlaylistTracks)
 * [Update-SpotifyPlaylist](Update‐SpotifyPlaylist)
+
