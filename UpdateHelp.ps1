@@ -22,6 +22,18 @@ $($h.description.Text.Trim())
 
 "@
 
+        if ($h.examples) {
+            $h.examples.example | ForEach-Object {
+                @"
+### $($_.title.Trim("-", " "))
+``````
+$($_.code.Trim())
+``````
+
+"@
+            }
+        }
+
         if ($h.parameters) {
             @"
 
@@ -61,7 +73,7 @@ function New-MarkdownHelpModule {
         [Parameter(Mandatory, ValueFromPipeline, ValueFromPipelineByPropertyName)]
         [string] $ModuleName
     )
-    $m =  $ModuleName 
+    $m = $ModuleName 
     @"
 # $($m.Name)
 

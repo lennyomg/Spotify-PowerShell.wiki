@@ -11,6 +11,15 @@ Remove-SpotifyPlaylistTracks [-PlaylistId] <String> -TrackUri <String[]> [<Commo
 ### Description
 Remove one or more items from a user's playlist.
 
+### EXAMPLE 1
+```
+"3cEYpjA9oz9GiPac4AsH4n"
+| Get-SpotifyPlaylistTracks
+| Select-Object -ExpandProperty track
+| Select-Object -ExpandProperty uri
+| Remove-SpotifyPlaylistTracks "3cEYpjA9oz9GiPac4AsH4n"
+```
+
 
 ### Parameters
 

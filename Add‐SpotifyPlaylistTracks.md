@@ -11,6 +11,16 @@ Add-SpotifyPlaylistTracks [-PlaylistId] <String> -TrackUri <String[]> [<CommonPa
 ### Description
 Add one or more items to a user's playlist.
 
+### EXAMPLE 1
+```
+Get-SpotifySavedAlbums
+| Select-Object -ExpandProperty album
+| Get-SpotifyAlbumTracks
+| Select-Object -ExpandProperty uri -Unique
+| Sort-Object { Get-Random }
+| Add-SpotifyPlaylistTracks "69kakrmDURRcDTMOnI9PXX"
+```
+
 
 ### Parameters
 

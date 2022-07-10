@@ -11,6 +11,11 @@ Get-SpotifyArtistTopTracks [-ArtistId] <String> [-Market <String>] [<CommonParam
 ### Description
 Get Spotify catalog information about an artist's top tracks by country.
 
+### EXAMPLE 1
+```
+Get-SpotifySavedArtists | Get-SpotifyArtistTopTracks
+```
+
 
 ### Parameters
 
