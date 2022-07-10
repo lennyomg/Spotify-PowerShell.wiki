@@ -23,9 +23,9 @@ $($h.description.Text.Trim())
 "@
 
         if ($h.examples) {
+            "### Examples"
             $h.examples.example | ForEach-Object {
                 @"
-### $($_.title.Trim("-", " "))
 ``````
 $($_.code.Trim())
 ``````

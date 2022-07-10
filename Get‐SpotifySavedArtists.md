@@ -11,7 +11,7 @@ Get-SpotifySavedArtists [<CommonParameters>]
 ### Description
 Get the current user's followed artists.
 
-### EXAMPLE 1
+### Examples
 ```
 Get-SpotifySavedArtists
 | Get-SpotifyArtistTopTracks

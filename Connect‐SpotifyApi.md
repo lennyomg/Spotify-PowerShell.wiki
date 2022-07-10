@@ -11,17 +11,15 @@ Connect-SpotifyApi [[-StatePath] <String>] [-Force] [-ClientId <String>] [-Scope
 ### Description
 For the initial authentication you will need to provide client id, client secret and autherization scopes.
 
-### EXAMPLE 1
+### Examples
 ```
 Connect-SpotifyApi
 ```
 
-### EXAMPLE 2
 ```
 Connect-SpotifyApi -Force
 ```
 
-### EXAMPLE 3
 ```
 Connect-SpotifyApi -Force -ClientId "1995f32ef11843249ddd581b8371d58f" -Scope "playlist-modify-private", "user-follow-read"
 ```
