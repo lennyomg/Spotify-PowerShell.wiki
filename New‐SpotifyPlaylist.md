@@ -5,7 +5,7 @@ Create playlist.
 
 ### Syntax
 ```
-New-SpotifyPlaylist [-UserId] <String> [[-Name] <String>] [[-Description] <String>] [[-Public] <Boolean>] [[-Collaborative] <Boolean>] [<CommonParameters>]
+New-SpotifyPlaylist [-UserId] <String> [-Name] <String> [[-Description] <String>] [[-Public] <Boolean>] [[-Collaborative] <Boolean>] [<CommonParameters>]
 ```
 
 ### Description
@@ -31,7 +31,7 @@ The user's Spotify user ID. Example value: "smedjan".
 The name for the new playlist, for example "Your Coolest Playlist". This name does not need to be unique; a user may have several playlists with the same name.
 
 * Type: String
-* Required: false
+* Required: true
 * Position: 2
 * Pipeline: false
 * Default value: none
