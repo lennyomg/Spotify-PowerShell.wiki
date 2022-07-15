@@ -5,7 +5,7 @@ Create playlist.
 
 ### Syntax
 ```
-New-SpotifyPlaylist [-UserId] <String> [-Name] <String> [[-Description] <String>] [[-Public] <Boolean>] [[-Collaborative] <Boolean>] [<CommonParameters>]
+New-SpotifyPlaylist -UserId <String> -Name <String> [-Description <String>] [-Public <Boolean>] [-Collaborative <Boolean>] [<CommonParameters>]
 ```
 
 ### Description
@@ -21,7 +21,7 @@ The user's Spotify user ID. Example value: "smedjan".
 
 * Type: String
 * Required: true
-* Position: 1
+* Position: named
 * Pipeline: false
 * Default value: none
 
@@ -32,7 +32,7 @@ The name for the new playlist, for example "Your Coolest Playlist". This name do
 
 * Type: String
 * Required: true
-* Position: 2
+* Position: named
 * Pipeline: false
 * Default value: none
 
@@ -43,7 +43,7 @@ Value for playlist description as displayed in Spotify Clients and in the Web AP
 
 * Type: String
 * Required: false
-* Position: 3
+* Position: named
 * Pipeline: false
 * Default value: none
 
@@ -54,7 +54,7 @@ Defaults to true. If true the playlist will be public, if false it will be priva
 
 * Type: Boolean
 * Required: false
-* Position: 4
+* Position: named
 * Pipeline: false
 * Default value: False
 
@@ -65,7 +65,7 @@ Defaults to false. If true the playlist will be collaborative. Note: to create a
 
 * Type: Boolean
 * Required: false
-* Position: 5
+* Position: named
 * Pipeline: false
 * Default value: False
 

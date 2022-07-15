@@ -26,7 +26,7 @@ The Spotify ID of the playlist. Example value: "3cEYpjA9oz9GiPac4AsH4n".
 
 * Type: String
 * Required: true
-* Position: 2
+* Position: 1
 * Pipeline: true (ByValue, ByPropertyName)
 * Default value: none
 

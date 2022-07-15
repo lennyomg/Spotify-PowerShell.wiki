@@ -5,7 +5,7 @@ Remove playlist items.
 
 ### Syntax
 ```
-Remove-SpotifyPlaylistTracks [-PlaylistId] <String> -TrackUri <String[]> [<CommonParameters>]
+Remove-SpotifyPlaylistTracks [-PlaylistId] <String> [-TrackUri] <String[]> [<CommonParameters>]
 ```
 
 ### Description
@@ -41,7 +41,7 @@ An array of Spotify URIs of the tracks or episodes to remove. For example: @("sp
 
 * Type: String[]
 * Required: true
-* Position: named
+* Position: 2
 * Pipeline: true (ByValue)
 * Default value: none
 
