@@ -1,15 +1,24 @@
-## Get-SpotifyCurrentUser
+## Get-SpotifyUser
 
 ### Synopsis
 Get current user's profile.
 
 ### Syntax
 ```
-Get-SpotifyCurrentUser [<CommonParameters>]
+Get-SpotifyUser [<CommonParameters>]
 ```
 
 ### Description
 Get detailed profile information about the current user (including the current user's username).
+
+### Examples
+```
+Get-SpotifyUser
+```
+
+
+### Outputs
+[Get-SpotifyUser.json](../../blob/master/outputs/Get-SpotifyUser.json)
 
 
 ### Links

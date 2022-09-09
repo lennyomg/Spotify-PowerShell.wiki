@@ -11,6 +11,19 @@ Get-SpotifyAlbumTracks [-AlbumId] <String> [<CommonParameters>]
 ### Description
 Get Spotify catalog information about an album’s tracks.
 
+### Examples
+```
+Get-SpotifyAlbumTracks "4aawyAB9vmqN3uQ7FjRGTy"
+```
+
+```
+Get-SpotifySavedAlbums | ForEach-Object { $_.album } | Get-SpotifyAlbumTracks
+```
+
+
+### Outputs
+[Get-SpotifyAlbumTracks.json](../../blob/master/outputs/Get-SpotifyAlbumTracks.json)
+
 
 ### Parameters
 

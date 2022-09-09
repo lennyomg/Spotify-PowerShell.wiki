@@ -11,6 +11,15 @@ Get-SpotifyAlbum [-AlbumId] <String> [<CommonParameters>]
 ### Description
 Get Spotify catalog information for a single album.
 
+### Examples
+```
+Get-SpotifyAlbum -AlbumId "4aawyAB9vmqN3uQ7FjRGTy"
+```
+
+
+### Outputs
+[Get-SpotifyAlbum.json](../../blob/master/outputs/Get-SpotifyAlbum.json)
+
 
 ### Parameters
 

@@ -14,11 +14,18 @@ Get the current user's followed artists.
 ### Examples
 ```
 Get-SpotifySavedArtists
-| Get-SpotifyArtistTopTracks
-| Select-Object -ExpandProperty uri
-| Sort-Object { Get-Random }
-| Add-SpotifyPlaylistTracks "3iCXOQzSHkzfXXmdUu7Qdf"
 ```
+
+```
+Get-SpotifySavedArtists 
+| Get-SpotifyArtistTopTracks 
+| Sort-Object { Get-Random } 
+| Add-SpotifyPlaylistTracks "56twaZEs2xHEr1kL5AXpIL"
+```
+
+
+### Outputs
+[Get-SpotifySavedArtists.json](../../blob/master/outputs/Get-SpotifySavedArtists.json)
 
 
 ### Links

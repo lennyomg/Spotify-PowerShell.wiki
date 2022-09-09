@@ -18,7 +18,7 @@ $(($h.syntax | Out-String).Trim())
 ``````
 
 ### Description
-$($h.description.Text.Trim())
+$(($h.description.Text -split "`n" | ForEach-Object { $_.Trim() }) -join " ")
 
 "@
 
@@ -34,6 +34,15 @@ $($_.code.Trim())
             }
         }
 
+        if (Test-Path "$($PSScriptRoot)/../Spotify-PowerShell/outputs/$($FunctionName).json"){
+            @"
+
+### Outputs
+[$($FunctionName).json](../../blob/master/outputs/$($FunctionName).json)
+
+"@
+        }
+
         if ($h.parameters) {
             @"
 
@@ -45,7 +54,7 @@ $($_.code.Trim())
 
 #### ``-$($_.name)``
 
-$($_.description.Text.Trim())
+$(($_.description.Text -split "`n" | ForEach-Object { $_.Trim() }) -join " ")
 
 * Type: $($_.type.name)
 * Required: $($_.required)
@@ -65,20 +74,6 @@ $($h.relatedLinks.navigationLink | ForEach-Object { $_.uri } | Join-String -Sepa
 
 "@
     }
-}
-
-function New-MarkdownHelpModule {
-    [CmdletBinding()]
-    param (
-        [Parameter(Mandatory, ValueFromPipeline, ValueFromPipelineByPropertyName)]
-        [string] $ModuleName
-    )
-    $m = $ModuleName 
-    @"
-# $($m.Name)
-
-$($m.ExportedFunctions.Keys | Out-Function | Join-String)
-"@
 }
 
 Import-Module ../Spotify-PowerShell/Spotify.psd1 -Force

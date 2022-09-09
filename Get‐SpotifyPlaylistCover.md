@@ -11,6 +11,19 @@ Get-SpotifyPlaylistCover [-PlaylistId] <String> [<CommonParameters>]
 ### Description
 Get the current image associated with a specific playlist.
 
+### Examples
+```
+Get-SpotifyPlaylistCover -PlaylistId "3cEYpjA9oz9GiPac4AsH4n"
+```
+
+```
+"3cEYpjA9oz9GiPac4AsH4n" | Get-SpotifyPlaylistCover
+```
+
+
+### Outputs
+[Get-SpotifyPlaylistCover.json](../../blob/master/outputs/Get-SpotifyPlaylistCover.json)
+
 
 ### Parameters
 

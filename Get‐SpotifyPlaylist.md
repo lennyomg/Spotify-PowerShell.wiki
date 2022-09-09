@@ -11,6 +11,19 @@ Get-SpotifyPlaylist [-PlaylistId] <String> [<CommonParameters>]
 ### Description
 Get a playlist owned by a Spotify user.
 
+### Examples
+```
+Get-SpotifyPlaylist -PlaylistId "3cEYpjA9oz9GiPac4AsH4n"
+```
+
+```
+"3cEYpjA9oz9GiPac4AsH4n" | Get-SpotifyPlaylist
+```
+
+
+### Outputs
+[Get-SpotifyPlaylist.json](../../blob/master/outputs/Get-SpotifyPlaylist.json)
+
 
 ### Parameters
 
@@ -22,7 +35,7 @@ The Spotify ID of the playlist. Example value: "3cEYpjA9oz9GiPac4AsH4n".
 * Type: String
 * Required: true
 * Position: 1
-* Pipeline: true (ByValue)
+* Pipeline: true (ByValue, ByPropertyName)
 * Default value: none
 
 

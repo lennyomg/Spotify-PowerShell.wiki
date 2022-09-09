@@ -5,11 +5,21 @@ Create playlist.
 
 ### Syntax
 ```
-New-SpotifyPlaylist -UserId <String> -Name <String> [-Description <String>] [-Public <Boolean>] [-Collaborative <Boolean>] [<CommonParameters>]
+New-SpotifyPlaylist -UserId <String> -Name <String> [-Description <String>] [-Public] [-Collaborative] [<CommonParameters>]
 ```
 
 ### Description
 Create a playlist for a Spotify user. (The playlist will be empty until you add tracks.)
+
+### Examples
+```
+$user = Get-SpotifyUser
+New-SpotifyPlaylist -UserId $user.id -Name "New playlist" -Description "Awesome songs" -Public
+```
+
+
+### Outputs
+[New-SpotifyPlaylist.json](../../blob/master/outputs/New-SpotifyPlaylist.json)
 
 
 ### Parameters
@@ -50,9 +60,9 @@ Value for playlist description as displayed in Spotify Clients and in the Web AP
 
 #### `-Public`
 
-Defaults to true. If true the playlist will be public, if false it will be private. To be able to create private playlists, the user must have granted the playlist-modify-private.
+Defaults to false. If true the playlist will be public, if false it will be private. To be able to create private playlists, the user must have granted the playlist-modify-private.
 
-* Type: Boolean
+* Type: SwitchParameter
 * Required: false
 * Position: named
 * Pipeline: false
@@ -63,7 +73,7 @@ Defaults to true. If true the playlist will be public, if false it will be priva
 
 Defaults to false. If true the playlist will be collaborative. Note: to create a collaborative playlist you must also set public to false. To create collaborative playlists you must have granted playlist-modify-private and playlist-modify-public.
 
-* Type: Boolean
+* Type: SwitchParameter
 * Required: false
 * Position: named
 * Pipeline: false

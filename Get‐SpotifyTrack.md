@@ -11,6 +11,15 @@ Get-SpotifyTrack [-TrackId] <String> [<CommonParameters>]
 ### Description
 Get Spotify catalog information for a single track identified by its unique Spotify ID.
 
+### Examples
+```
+Get-SpotifyTrack -TrackId "11dFghVXANMlKmJXsNCbNl"
+```
+
+
+### Outputs
+[Get-SpotifyTrack.json](../../blob/master/outputs/Get-SpotifyTrack.json)
+
 
 ### Parameters
 

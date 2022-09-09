@@ -5,11 +5,16 @@ Change playlist details.
 
 ### Syntax
 ```
-Update-SpotifyPlaylist [-PlaylistId] <String> [-Name <String>] [-Description <String>] [-Public <Object>] [-Collaborative <Object>] [<CommonParameters>]
+Update-SpotifyPlaylist [-PlaylistId] <String> [-Name <String>] [-Description <String>] [-Public <Boolean>] [-Collaborative <Boolean>] [<CommonParameters>]
 ```
 
 ### Description
 Change a playlist's name and public/private state. (The user must, of course, own the playlist.)
+
+### Examples
+```
+Update-Playlist -PlaylistId "3cEYpjA9oz9GiPac4AsH4n" -Name "New name" -Public $false
+```
 
 
 ### Parameters
@@ -52,22 +57,22 @@ Value for playlist description as displayed in Spotify Clients and in the Web AP
 
 If true the playlist will be public, if false it will be private.
 
-* Type: Object
+* Type: Boolean
 * Required: false
 * Position: named
 * Pipeline: false
-* Default value: none
+* Default value: False
 
 
 #### `-Collaborative`
 
 If true, the playlist will become collaborative and other users will be able to modify the playlist in their Spotify client. Note: You can only set collaborative to true on non-public playlists.
 
-* Type: Object
+* Type: Boolean
 * Required: false
 * Position: named
 * Pipeline: false
-* Default value: none
+* Default value: False
 
 
 ### Links

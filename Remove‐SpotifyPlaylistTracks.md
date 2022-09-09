@@ -13,10 +13,13 @@ Remove one or more items from a user's playlist.
 
 ### Examples
 ```
+Remove-SpotifyPlaylistTracks -PlaylistId "3cEYpjA9oz9GiPac4AsH4n" -TrackUri "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M"
+```
+
+```
 "3cEYpjA9oz9GiPac4AsH4n"
 | Get-SpotifyPlaylistTracks
-| Select-Object -ExpandProperty track
-| Select-Object -ExpandProperty uri
+| ForEach { $_.track }
 | Remove-SpotifyPlaylistTracks "3cEYpjA9oz9GiPac4AsH4n"
 ```
 
@@ -37,12 +40,12 @@ The Spotify ID of the playlist. Example value: "3cEYpjA9oz9GiPac4AsH4n".
 
 #### `-TrackUri`
 
-An array of Spotify URIs of the tracks or episodes to remove. For example: @("spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M").
+An array of Spotify URIs of the tracks or episodes to remove. For example: "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M". Can be more than 100.
 
 * Type: String[]
 * Required: true
 * Position: 2
-* Pipeline: true (ByValue)
+* Pipeline: true (ByValue, ByPropertyName)
 * Default value: none
 
 

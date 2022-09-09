@@ -1,7 +1,7 @@
 ## Connect-SpotifyApi
 
 ### Synopsis
-Creates a new spotify token or refreshes the existing one and configures global variables.
+Authenticates in Spotify Web API.
 
 ### Syntax
 ```
@@ -9,7 +9,7 @@ Connect-SpotifyApi [[-StatePath] <String>] [-Force] [-ClientId <String>] [-Scope
 ```
 
 ### Description
-For the initial authentication you will need to provide client id, client secret and autherization scopes.
+Creates a new spotify token or refreshes the existing one and configures global variables. For the initial authentication you will need to provide client id, client secret and autherization scopes. Put this command at the top of your script. Call this command if you get the "401 token expired" error.
 
 ### Examples
 ```
@@ -21,7 +21,7 @@ Connect-SpotifyApi -Force
 ```
 
 ```
-Connect-SpotifyApi -Force -ClientId "1995f32ef11843249ddd581b8371d58f" -Scope "playlist-modify-private", "user-follow-read"
+Connect-SpotifyApi -Force -ClientId "1995f32ef1a843249ddd581b8371d58f" -Scope "playlist-modify-private", "user-follow-read"
 ```
 
 

@@ -13,8 +13,16 @@ Get Spotify catalog information about an artist's top tracks by country.
 
 ### Examples
 ```
+Get-SpotifyArtistTopTracks
+```
+
+```
 Get-SpotifySavedArtists | Get-SpotifyArtistTopTracks
 ```
+
+
+### Outputs
+[Get-SpotifyArtistTopTracks.json](../../blob/master/outputs/Get-SpotifyArtistTopTracks.json)
 
 
 ### Parameters

@@ -11,6 +11,19 @@ Get-SpotifyArtist [-ArtistId] <String> [<CommonParameters>]
 ### Description
 Get Spotify catalog information for a single artist identified by their unique Spotify ID.
 
+### Examples
+```
+Get-SpotifyArtist "0TnOYISbd1XYRBk9myaseg"
+```
+
+```
+"2CIMQHirSU0MQqyYHq0eOx", "57dN52uHvrHOxijzpIgu3E", "1vCWHaC5f2uS3yhpwWbIA6" | Get-SpotifyArtist
+```
+
+
+### Outputs
+[Get-SpotifyArtist.json](../../blob/master/outputs/Get-SpotifyArtist.json)
+
 
 ### Parameters
 

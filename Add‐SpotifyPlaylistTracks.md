@@ -13,8 +13,12 @@ Add one or more items to a user's playlist.
 
 ### Examples
 ```
+Add-SpotifyPlaylistTracks -PlaylistId "3cEYpjA9oz9GiPac4AsH4n" -TrackUri "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M"
+```
+
+```
 Get-SpotifySavedAlbums
-| Select-Object -ExpandProperty album
+| ForEach { $_.album }
 | Get-SpotifyAlbumTracks
 | Select-Object -ExpandProperty uri -Unique
 | Sort-Object { Get-Random }
@@ -38,12 +42,12 @@ The Spotify ID of the playlist. Example value: "3cEYpjA9oz9GiPac4AsH4n".
 
 #### `-TrackUri`
 
-An array of Spotify URIs of the tracks or episodes to remove. For example: @("spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M").
+An array of Spotify URIs of the tracks or episodes to remove. For example: "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M". Can be more than 100.
 
 * Type: String[]
 * Required: true
 * Position: 2
-* Pipeline: true (ByValue)
+* Pipeline: true (ByValue, ByPropertyName)
 * Default value: none
 
 

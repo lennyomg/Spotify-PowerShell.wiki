@@ -11,6 +11,19 @@ Get-SpotifyArtistAlbums [-ArtistId] <String> [<CommonParameters>]
 ### Description
 Get Spotify catalog information about an artist's albums.
 
+### Examples
+```
+Get-SpotifyArtistAlbums "0TnOYISbd1XYRBk9myaseg"
+```
+
+```
+Get-SpotifySavedArtists | Get-SpotifyArtistAlbums
+```
+
+
+### Outputs
+[Get-SpotifyArtistAlbums.json](../../blob/master/outputs/Get-SpotifyArtistAlbums.json)
+
 
 ### Parameters
 

@@ -13,8 +13,12 @@ Get a list of the playlists owned or followed by the current Spotify user.
 
 ### Examples
 ```
-Get-SpotifySavedAlbums | Select-Object -ExpandProperty album
+Get-SpotifySavedPlaylists
 ```
+
+
+### Outputs
+[Get-SpotifySavedPlaylists.json](../../blob/master/outputs/Get-SpotifySavedPlaylists.json)
 
 
 ### Links
