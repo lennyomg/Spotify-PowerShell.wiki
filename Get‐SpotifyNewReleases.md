@@ -22,7 +22,7 @@ Get-SpotifyNewReleases | Get-SpotifyAlbumTracks
 
 
 ### Outputs
-[Get-SpotifyNewReleases.json](../../blob/master/outputs/Get-SpotifyNewReleases.json)
+[Get-SpotifyNewReleases.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyNewReleases.json)
 
 
 ### Links

@@ -22,7 +22,7 @@ Get-SpotifyPlaylist -PlaylistId "3cEYpjA9oz9GiPac4AsH4n"
 
 
 ### Outputs
-[Get-SpotifyPlaylist.json](../../blob/master/outputs/Get-SpotifyPlaylist.json)
+[Get-SpotifyPlaylist.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyPlaylist.json)
 
 
 ### Parameters

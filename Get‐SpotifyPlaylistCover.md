@@ -22,7 +22,7 @@ Get-SpotifyPlaylistCover -PlaylistId "3cEYpjA9oz9GiPac4AsH4n"
 
 
 ### Outputs
-[Get-SpotifyPlaylistCover.json](../../blob/master/outputs/Get-SpotifyPlaylistCover.json)
+[Get-SpotifyPlaylistCover.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyPlaylistCover.json)
 
 
 ### Parameters

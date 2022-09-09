@@ -18,7 +18,7 @@ Get-SpotifyTrackAnalysis -TrackId "11dFghVXANMlKmJXsNCbNl"
 
 
 ### Outputs
-[Get-SpotifyTrackAnalysis.json](../../blob/master/outputs/Get-SpotifyTrackAnalysis.json)
+[Get-SpotifyTrackAnalysis.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyTrackAnalysis.json)
 
 
 ### Parameters

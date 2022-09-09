@@ -22,7 +22,7 @@ Get-SpotifySavedAlbums | ForEach-Object { $_.album } | Get-SpotifyAlbumTracks
 
 
 ### Outputs
-[Get-SpotifySavedAlbums.json](../../blob/master/outputs/Get-SpotifySavedAlbums.json)
+[Get-SpotifySavedAlbums.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifySavedAlbums.json)
 
 
 ### Links

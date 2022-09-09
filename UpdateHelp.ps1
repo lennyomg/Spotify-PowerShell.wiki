@@ -38,7 +38,7 @@ $($_.code.Trim())
             @"
 
 ### Outputs
-[$($FunctionName).json](../../blob/master/outputs/$($FunctionName).json)
+[$($FunctionName).json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/$($FunctionName).json)
 
 "@
         }

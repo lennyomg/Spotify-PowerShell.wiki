@@ -22,7 +22,7 @@ Get-SpotifyArtist "0TnOYISbd1XYRBk9myaseg"
 
 
 ### Outputs
-[Get-SpotifyArtist.json](../../blob/master/outputs/Get-SpotifyArtist.json)
+[Get-SpotifyArtist.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyArtist.json)
 
 
 ### Parameters

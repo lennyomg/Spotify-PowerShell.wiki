@@ -25,7 +25,7 @@ Get-SpotifySavedArtists
 
 
 ### Outputs
-[Get-SpotifySavedArtists.json](../../blob/master/outputs/Get-SpotifySavedArtists.json)
+[Get-SpotifySavedArtists.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifySavedArtists.json)
 
 
 ### Links

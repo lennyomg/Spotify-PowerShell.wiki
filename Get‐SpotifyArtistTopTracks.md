@@ -22,7 +22,7 @@ Get-SpotifySavedArtists | Get-SpotifyArtistTopTracks
 
 
 ### Outputs
-[Get-SpotifyArtistTopTracks.json](../../blob/master/outputs/Get-SpotifyArtistTopTracks.json)
+[Get-SpotifyArtistTopTracks.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyArtistTopTracks.json)
 
 
 ### Parameters

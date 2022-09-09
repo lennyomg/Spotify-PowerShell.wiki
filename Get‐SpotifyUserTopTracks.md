@@ -22,7 +22,7 @@ Get-SpotifyUserTopTracks long_term
 
 
 ### Outputs
-[Get-SpotifyUserTopTracks.json](../../blob/master/outputs/Get-SpotifyUserTopTracks.json)
+[Get-SpotifyUserTopTracks.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyUserTopTracks.json)
 
 
 ### Parameters

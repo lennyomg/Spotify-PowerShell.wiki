@@ -18,7 +18,7 @@ Get-SpotifyUser
 
 
 ### Outputs
-[Get-SpotifyUser.json](../../blob/master/outputs/Get-SpotifyUser.json)
+[Get-SpotifyUser.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyUser.json)
 
 
 ### Links

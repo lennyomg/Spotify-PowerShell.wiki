@@ -22,7 +22,7 @@ Get-SpotifyUserTopArtists long_term
 
 
 ### Outputs
-[Get-SpotifyUserTopArtists.json](../../blob/master/outputs/Get-SpotifyUserTopArtists.json)
+[Get-SpotifyUserTopArtists.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyUserTopArtists.json)
 
 
 ### Parameters

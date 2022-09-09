@@ -18,7 +18,7 @@ Get-SpotifyTrackFeatures -TrackId "11dFghVXANMlKmJXsNCbNl"
 
 
 ### Outputs
-[Get-SpotifyTrackFeatures.json](../../blob/master/outputs/Get-SpotifyTrackFeatures.json)
+[Get-SpotifyTrackFeatures.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyTrackFeatures.json)
 
 
 ### Parameters

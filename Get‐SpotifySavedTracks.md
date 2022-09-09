@@ -18,7 +18,7 @@ Get-SpotifySavedTracks
 
 
 ### Outputs
-[Get-SpotifySavedTracks.json](../../blob/master/outputs/Get-SpotifySavedTracks.json)
+[Get-SpotifySavedTracks.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifySavedTracks.json)
 
 
 ### Links

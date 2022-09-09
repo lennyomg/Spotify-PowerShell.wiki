@@ -18,7 +18,7 @@ Get-SpotifyPlaylistTracks "3cEYpjA9oz9GiPac4AsH4n" | Select-Object -ExpandProper
 
 
 ### Outputs
-[Get-SpotifyPlaylistTracks.json](../../blob/master/outputs/Get-SpotifyPlaylistTracks.json)
+[Get-SpotifyPlaylistTracks.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyPlaylistTracks.json)
 
 
 ### Parameters

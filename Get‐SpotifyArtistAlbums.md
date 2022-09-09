@@ -22,7 +22,7 @@ Get-SpotifySavedArtists | Get-SpotifyArtistAlbums
 
 
 ### Outputs
-[Get-SpotifyArtistAlbums.json](../../blob/master/outputs/Get-SpotifyArtistAlbums.json)
+[Get-SpotifyArtistAlbums.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyArtistAlbums.json)
 
 
 ### Parameters

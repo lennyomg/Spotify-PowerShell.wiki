@@ -18,7 +18,7 @@ Get-SpotifyRecentlyPlayed
 
 
 ### Outputs
-[Get-SpotifyRecentlyPlayed.json](../../blob/master/outputs/Get-SpotifyRecentlyPlayed.json)
+[Get-SpotifyRecentlyPlayed.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyRecentlyPlayed.json)
 
 
 ### Links

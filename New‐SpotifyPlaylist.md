@@ -19,7 +19,7 @@ New-SpotifyPlaylist -UserId $user.id -Name "New playlist" -Description "Awesome 
 
 
 ### Outputs
-[New-SpotifyPlaylist.json](../../blob/master/outputs/New-SpotifyPlaylist.json)
+[New-SpotifyPlaylist.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/New-SpotifyPlaylist.json)
 
 
 ### Parameters

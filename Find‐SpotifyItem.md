@@ -22,7 +22,7 @@ Find-SpotifyItem -Query "rock" -Type playlist, track
 
 
 ### Outputs
-[Find-SpotifyItem.json](../../blob/master/outputs/Find-SpotifyItem.json)
+[Find-SpotifyItem.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Find-SpotifyItem.json)
 
 
 ### Parameters

@@ -18,7 +18,7 @@ Get-SpotifyGenres
 
 
 ### Outputs
-[Get-SpotifyGenres.json](../../blob/master/outputs/Get-SpotifyGenres.json)
+[Get-SpotifyGenres.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyGenres.json)
 
 
 ### Links

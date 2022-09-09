@@ -18,7 +18,7 @@ Get-SpotifyAlbum -AlbumId "4aawyAB9vmqN3uQ7FjRGTy"
 
 
 ### Outputs
-[Get-SpotifyAlbum.json](../../blob/master/outputs/Get-SpotifyAlbum.json)
+[Get-SpotifyAlbum.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyAlbum.json)
 
 
 ### Parameters

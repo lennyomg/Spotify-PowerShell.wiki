@@ -18,7 +18,7 @@ Get-SpotifyArtistRelatedArtists "0TnOYISbd1XYRBk9myaseg"
 
 
 ### Outputs
-[Get-SpotifyArtistRelatedArtists.json](../../blob/master/outputs/Get-SpotifyArtistRelatedArtists.json)
+[Get-SpotifyArtistRelatedArtists.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyArtistRelatedArtists.json)
 
 
 ### Parameters

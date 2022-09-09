@@ -18,7 +18,7 @@ Get-SpotifyMarkets
 
 
 ### Outputs
-[Get-SpotifyMarkets.json](../../blob/master/outputs/Get-SpotifyMarkets.json)
+[Get-SpotifyMarkets.json](https://github.com/lennyomg/Spotify-PowerShell/blob/master/outputs/Get-SpotifyMarkets.json)
 
 
 ### Links
