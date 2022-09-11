@@ -20,6 +20,7 @@
 * [Get-SpotifyPlaylistCover](Get‐SpotifyPlaylistCover)
 * [Get-SpotifyPlaylistTracks](Get‐SpotifyPlaylistTracks)
 * [Get-SpotifyRecentlyPlayed](Get‐SpotifyRecentlyPlayed)
+* [Get-SpotifyRecommendations](Get‐SpotifyRecommendations)
 * [Get-SpotifySavedAlbums](Get‐SpotifySavedAlbums)
 * [Get-SpotifySavedArtists](Get‐SpotifySavedArtists)
 * [Get-SpotifySavedPlaylists](Get‐SpotifySavedPlaylists)
