@@ -81,9 +81,14 @@ Get-ChildItem *.md -Exclude "Home.md" | Remove-Item -Force
 $module = Get-Module "Spotify"
 $module.ExportedFunctions.Keys | ForEach-Object { New-MarkdownHelpFunction -FunctionName $_ | Out-File "$($_.Replace("-", "‐")).md" }
 
+$toc = $module.ExportedFunctions.Keys 
+| Group-Object { (Get-Help $_).Functionality }
+| Sort-Object { $_.Name }
+| ForEach-Object { "### $($_.Name)`n`n{0}`n" -f ($_.Group | Sort-Object | ForEach-Object { "* [{0}]({1})" -f $_, $($_.Replace("-", "‐")) } | Join-String -Separator "`n") }
+| Join-String -Separator "`n"
+
 @"
 # Spotify Module
 
-$($module.ExportedFunctions.Keys | ForEach-Object { "* [{0}]({1})" -f $_, $($_.Replace("-", "‐")) } | Join-String -Separator "`n")
-
+$($toc)
 "@ | Out-File "Home.md"
