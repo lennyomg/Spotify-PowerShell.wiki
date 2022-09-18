@@ -13,7 +13,7 @@ Get full details of the items of a playlist owned by a Spotify user.
 
 ### Examples
 ```
-Get-SpotifyPlaylistTracks "3cEYpjA9oz9GiPac4AsH4n" | Select-Object -ExpandProperty track
+Get-SpotifyPlaylistTracks "3cEYpjA9oz9GiPac4AsH4n"
 ```
 
 

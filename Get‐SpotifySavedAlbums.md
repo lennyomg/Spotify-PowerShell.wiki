@@ -17,7 +17,7 @@ Get-SpotifySavedAlbums
 ```
 
 ```
-Get-SpotifySavedAlbums | ForEach-Object { $_.album } | Get-SpotifyAlbumTracks
+Get-SpotifySavedAlbums | Get-SpotifyAlbumTracks
 ```
 
 
