@@ -76,7 +76,7 @@ $($h.relatedLinks.navigationLink | ForEach-Object { $_.uri } | Join-String -Sepa
     }
 }
 
-Import-Module ../Spotify-PowerShell/Spotify.psd1 -Force
+Import-Module ../Spotify-PowerShell/module/Spotify.psd1 -Force
 Get-ChildItem *.md -Exclude "Home.md" | Remove-Item -Force
 $module = Get-Module "Spotify"
 $module.ExportedFunctions.Keys | ForEach-Object { New-MarkdownHelpFunction -FunctionName $_ | Out-File "$($_.Replace("-", "‐")).md" }

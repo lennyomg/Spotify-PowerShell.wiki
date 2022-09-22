@@ -13,7 +13,7 @@ Get Spotify catalog information about an artist's top tracks by country.
 
 ### Examples
 ```
-Get-SpotifyArtistTopTracks
+Get-SpotifyArtistTopTracks "0TnOYISbd1XYRBk9myaseg"
 ```
 
 ```

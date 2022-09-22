@@ -5,7 +5,7 @@ Search for item.
 
 ### Syntax
 ```
-Find-SpotifyItem [-Query] <String> [-Type <String[]>] [<CommonParameters>]
+Find-SpotifyItem [-Query] <String> [-Type] <String[]> [<CommonParameters>]
 ```
 
 ### Description
@@ -44,10 +44,10 @@ Your search query. You can narrow down your search using field filters. The avai
 A comma-separated list of item types to search across. Search results include hits from all the specified item types. Allowed values: "album", "artist", "playlist", "track", "show", "episode". Example value: "track artist"
 
 * Type: String[]
-* Required: false
-* Position: named
+* Required: true
+* Position: 2
 * Pipeline: false
-* Default value: @("album", "artist", "playlist", "track")
+* Default value: none
 
 
 ### Links
