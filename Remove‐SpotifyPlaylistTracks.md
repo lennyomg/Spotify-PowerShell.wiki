@@ -5,7 +5,7 @@ Remove playlist items.
 
 ### Syntax
 ```
-Remove-SpotifyPlaylistTracks [-PlaylistId] <String> [-TrackUri] <String[]> [<CommonParameters>]
+Remove-SpotifyPlaylistTracks [-PlaylistId] <String> [-TrackId] <String[]> [<CommonParameters>]
 ```
 
 ### Description
@@ -13,7 +13,7 @@ Remove one or more items from a user's playlist.
 
 ### Examples
 ```
-Remove-SpotifyPlaylistTracks -PlaylistId "3cEYpjA9oz9GiPac4AsH4n" -TrackUri "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M"
+Remove-SpotifyPlaylistTracks -PlaylistId "3cEYpjA9oz9GiPac4AsH4n" -TrackId "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M"
 ```
 
 ```
@@ -37,9 +37,9 @@ The Spotify ID of the playlist. Example value: "3cEYpjA9oz9GiPac4AsH4n".
 * Default value: none
 
 
-#### `-TrackUri`
+#### `-TrackId`
 
-An array of Spotify URIs of the tracks or episodes to remove. For example: "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M". Can be more than 100.
+An array of Spotify URIs of the tracks or episodes to remove. For example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". Can be more than 100.
 
 * Type: String[]
 * Required: true

@@ -5,7 +5,7 @@ Add items to playlist.
 
 ### Syntax
 ```
-Add-SpotifyPlaylistTracks [-PlaylistId] <String> [-TrackUri] <String[]> [<CommonParameters>]
+Add-SpotifyPlaylistTracks [-PlaylistId] <String> [-TrackId] <String[]> [<CommonParameters>]
 ```
 
 ### Description
@@ -13,15 +13,19 @@ Add one or more items to a user's playlist.
 
 ### Examples
 ```
-Add-SpotifyPlaylistTracks -PlaylistId "3cEYpjA9oz9GiPac4AsH4n" -TrackUri "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M"
+Add-SpotifyPlaylistTracks -PlaylistId "3cEYpjA9oz9GiPac4AsH4n" -TrackId "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M"
 ```
 
 ```
 Get-SpotifySavedAlbums
 | Get-SpotifyAlbumTracks
-| Select-Object -ExpandProperty uri -Unique
+| Select-Object -ExpandProperty id -Unique
 | Sort-Object { Get-Random }
 | Add-SpotifyPlaylistTracks "69kakrmDURRcDTMOnI9PXX"
+```
+
+```
+Get-SpotifySavedTracks | Add-SpotifyPlaylistTracks "69kakrmDURRcDTMOnI9PXX"
 ```
 
 
@@ -39,9 +43,9 @@ The Spotify ID of the playlist. Example value: "3cEYpjA9oz9GiPac4AsH4n".
 * Default value: none
 
 
-#### `-TrackUri`
+#### `-TrackId`
 
-An array of Spotify URIs of the tracks or episodes to remove. For example: "spotify:track:4iV5W9uYEdYUVa79Axb7Rh", "spotify:track:1301WleyT98MSxVHPZCA6M". Can be more than 100.
+An array of Spotify URIs of the tracks or episodes to remove. For example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". Can be more than 100.
 
 * Type: String[]
 * Required: true
