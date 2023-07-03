@@ -21,7 +21,8 @@
 
 ### Base
 
-* [Connect-SpotifyApi](Connect‐SpotifyApi)
+* [New-SpotifyAccessToken](New‐SpotifyAccessToken)
+* [Update-SpotifyAccessToken](Update‐SpotifyAccessToken)
 
 ### Genre
 

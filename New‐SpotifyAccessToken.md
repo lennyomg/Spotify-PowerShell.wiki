@@ -1,61 +1,41 @@
-## Connect-SpotifyApi
+## New-SpotifyAccessToken
 
 ### Synopsis
-Authenticates in Spotify Web API.
+Requests a new authorization token for Spotify Web API.
 
 ### Syntax
 ```
-Connect-SpotifyApi [[-StatePath] <String>] [-Force] [-ClientId <String>] [-Scope <String[]>] [<CommonParameters>]
+New-SpotifyAccessToken -ClientId <String> [-Scope <String[]>] [-PassThru] [-StatePath <String>] [<CommonParameters>]
+
+New-SpotifyAccessToken -AuthorizationCode <String> [-PassThru] [-StatePath <String>] [<CommonParameters>]
 ```
 
 ### Description
-Creates a new spotify token or refreshes the existing one and configures global variables. For the initial authentication you will need to provide client id, client secret and autherization scopes. Put this command at the top of your script. Call this command if you get the "401 token expired" error.
+
 
 ### Examples
 ```
-Connect-SpotifyApi
+New-SpotifyAccessToken -ClientId "id" -Scope "playlist-modify-private", "user-follow-read"
 ```
 
 ```
-Connect-SpotifyApi -Force
+New-SpotifyAccessToken -AutorizationCode "code"
 ```
 
 ```
-Connect-SpotifyApi -Force -ClientId "1995f32ef1a843249ddd581b8371d58f" -Scope "playlist-modify-private", "user-follow-read"
+$code_url = New-SpotifyAccessToken -ClientId "id" -PassThru
 ```
 
 
 ### Parameters
 
 
-#### `-StatePath`
-
-Path to a file to store client information and authentication token.
-
-* Type: String
-* Required: false
-* Position: 1
-* Pipeline: false
-* Default value: "$HOME/spotify-pwsh-state.xml"
-
-
-#### `-Force`
-
-Forces a new authentication.
-
-* Type: SwitchParameter
-* Required: false
-* Position: named
-* Pipeline: false
-* Default value: False
-
-
 #### `-ClientId`
 
-Predefined client Id (optional).
+Application client id (copy from Spotify dashboard).
 
 * Type: String
-* Required: false
+* Required: true
 * Position: named
 * Pipeline: false
 * Default value: none
@@ -89,6 +69,39 @@ Predefined list of scopes. Full access by default.
             "user-read-private",
             "user-library-modify",
             "user-library-read")
+
+
+#### `-AuthorizationCode`
+
+Autorization code which you get after completing authentication.
+
+* Type: String
+* Required: true
+* Position: named
+* Pipeline: false
+* Default value: none
+
+
+#### `-PassThru`
+
+Write results to pipeline.
+
+* Type: SwitchParameter
+* Required: false
+* Position: named
+* Pipeline: false
+* Default value: False
+
+
+#### `-StatePath`
+
+Path to a file to store client information and autorization token.
+
+* Type: String
+* Required: false
+* Position: named
+* Pipeline: false
+* Default value: "$HOME/.spotify-pwsh-state"
 
 
 ### Links
