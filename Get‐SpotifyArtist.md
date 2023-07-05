@@ -1,19 +1,23 @@
 ## Get-SpotifyArtist
 
 ### Synopsis
-Get artist.
+Get one or several artists.
 
 ### Syntax
 ```
-Get-SpotifyArtist [-ArtistId] <String> [<CommonParameters>]
+Get-SpotifyArtist [-ArtistId] <String[]> [<CommonParameters>]
 ```
 
 ### Description
-Get Spotify catalog information for a single artist identified by their unique Spotify ID.
+Get Spotify catalog information for several artists based on their Spotify IDs.
 
 ### Examples
 ```
-Get-SpotifyArtist "0TnOYISbd1XYRBk9myaseg"
+Get-SpotifyArtist -ArtistId "0TnOYISbd1XYRBk9myaseg"
+```
+
+```
+Get-SpotifyArtist 2CIMQHirSU0MQqyYHq0eOx, 57dN52uHvrHOxijzpIgu3E, 1vCWHaC5f2uS3yhpwWbIA6
 ```
 
 ```
@@ -30,9 +34,9 @@ Get-SpotifyArtist "0TnOYISbd1XYRBk9myaseg"
 
 #### `-ArtistId`
 
-The Spotify ID of the artist. Example value: "0TnOYISbd1XYRBk9myaseg".
+A list of the Spotify IDs for the artists. Can be more than 50.
 
-* Type: String
+* Type: String[]
 * Required: true
 * Position: 1
 * Pipeline: true (ByValue, ByPropertyName)
@@ -40,6 +44,6 @@ The Spotify ID of the artist. Example value: "0TnOYISbd1XYRBk9myaseg".
 
 
 ### Links
-https://developer.spotify.com/documentation/web-api/reference/#/operations/get-an-artist
+https://developer.spotify.com/documentation/web-api/reference/get-multiple-artists
 
 

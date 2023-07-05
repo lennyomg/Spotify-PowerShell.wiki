@@ -1,19 +1,27 @@
 ## Get-SpotifyTrack
 
 ### Synopsis
-Get track.
+Get one or several tracks.
 
 ### Syntax
 ```
-Get-SpotifyTrack [-TrackId] <String> [<CommonParameters>]
+Get-SpotifyTrack [-TrackId] <String[]> [<CommonParameters>]
 ```
 
 ### Description
-Get Spotify catalog information for a single track identified by its unique Spotify ID.
+Get Spotify catalog information for multiple tracks based on their Spotify IDs.
 
 ### Examples
 ```
 Get-SpotifyTrack -TrackId "11dFghVXANMlKmJXsNCbNl"
+```
+
+```
+Get-SpotifyTrack 11dFghVXANMlKmJXsNCbNl, 3WM935x8fQpvSskUP1LHPB
+```
+
+```
+"11dFghVXANMlKmJXsNCbNl", "3WM935x8fQpvSskUP1LHPB" | Get-SpotifyTrack
 ```
 
 
@@ -26,9 +34,9 @@ Get-SpotifyTrack -TrackId "11dFghVXANMlKmJXsNCbNl"
 
 #### `-TrackId`
 
-The Spotify ID for the track. Example value: "11dFghVXANMlKmJXsNCbNl".
+A list of the Spotify IDs. Can be more than 50. Example value: "11dFghVXANMlKmJXsNCbNl".
 
-* Type: String
+* Type: String[]
 * Required: true
 * Position: 1
 * Pipeline: true (ByValue, ByPropertyName)
@@ -36,6 +44,6 @@ The Spotify ID for the track. Example value: "11dFghVXANMlKmJXsNCbNl".
 
 
 ### Links
-https://developer.spotify.com/documentation/web-api/reference/#/operations/get-track
+https://developer.spotify.com/documentation/web-api/reference/get-several-tracks
 
 
