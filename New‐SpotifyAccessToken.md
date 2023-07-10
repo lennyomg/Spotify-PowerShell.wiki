@@ -101,7 +101,7 @@ Path to a file to store client information and autorization token.
 * Required: false
 * Position: named
 * Pipeline: false
-* Default value: "$HOME/.spotify-pwsh-state"
+* Default value: $global:SpotifyTokenPath ?? "$HOME/.spotify-pwsh-state"
 
 
 ### Links
